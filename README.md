@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # my-project
 
 This template should help get you started developing with Vue 3 in Vite.
@@ -36,3 +37,6 @@ npm run dev
 ```sh
 npm run build
 ```
+=======
+# Vue_it_academ_project
+>>>>>>> 5fba896e38a79180fc847b1f7297164ad6100716
